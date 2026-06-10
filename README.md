@@ -57,9 +57,9 @@ SCPI command reference, and single-point + voltage-sweep patterns.
 
 ## Layout
 ```
-SCAN_sourcemeter/
+KEITHLEY_2401_Python/
 ├── README.md
-├── data/                 # shared CSV/PNG output, dated subfolders
+├── data/                 # local CSV/PNG output, dated subfolders (gitignored — not in repo)
 ├── GPIB/
 │   ├── SweepPV.ipynb      # ✏️ original PyVISA/GPIB notebook
 │   └── pv_plot_utils.py
